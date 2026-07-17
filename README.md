@@ -1,5 +1,9 @@
 ## O projekcie
 
+<img width="1708" height="470" alt="WhatsApp Image 2026-07-17 at 23 01 11" src="https://github.com/user-attachments/assets/e6e224dc-202a-4582-82fd-c46439fe970b" />
+<img width="603" height="291" alt="Zrzut ekranu 2026-07-17 235127" src="https://github.com/user-attachments/assets/905ae0c6-a15b-416b-a1d2-01638062137e" />
+
+
 Projekt to responsywny kontroler adresowalnego paska LED (WS2812B) stworzony z myślą o platformie **Arduino Nano (ATmega328P)**. Głównym założeniem było stworzenie systemu, który pozwala na płynne wyświetlanie złożonych animacji świetlnych przy jednoczesnej pełnej kontroli nad parametrami pracy w czasie rzeczywistym przez port szeregowy (Serial Monitor).
 
 Wymagało to rygorystycznego podejścia do zarządzania pamięcią oraz czasem procesora z uwagi na ograniczenia sprzętowe układu AVR.
